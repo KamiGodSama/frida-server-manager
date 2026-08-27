@@ -1,0 +1,9 @@
+# Runtime state
+frida_state.json
+
+# Auto-downloaded tools (adb platform-tools, 7zr.exe, downloads)
+tools/
+
+# Temp / logs
+*.log
+tmp_files.txt
