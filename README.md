@@ -38,7 +38,7 @@ Everything else (`.xz` extractor, frida-server binary) is fetched automatically.
 
 ```powershell
 # 1. Clone
-git clone https://github.com/<your-username>/frida-server-manager.git
+git clone https://github.com/KamiGodSama/frida-server-manager.git
 cd frida-server-manager
 
 # 2. (Windows) Allow scripts for this process only — or set your preferred
